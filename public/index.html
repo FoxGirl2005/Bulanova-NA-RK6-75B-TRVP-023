@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Флора — управление заказами</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header><div class="brand"><span class="brand-mark" aria-hidden="true">✿</span><span>Флора</span></div><div class="header-date"><span>Рабочий день</span><strong id="date"></strong><button id="advance" class="outline">Следующий день →</button></div></header>
+  <main>
+    <section class="intro"><div class="intro-copy"><p class="eyebrow">ЦВЕТОЧНЫЙ МАГАЗИН</p><h1>Заказы и остатки</h1><p>Формируйте букеты и планируйте отгрузку цветов.</p></div><div class="intro-photo" aria-hidden="true"><img src="/flower-hero.png" alt=""></div></section>
+    <div class="layout">
+      <aside class="stock-panel"><div class="section-title stock-heading"><div class="section-heading"><span class="section-icon" aria-hidden="true">✿</span><div><h2>Цветы в наличии</h2><span id="stock-count"></span></div></div></div><div id="flowers" class="stock"></div><p class="hint">Доступное количество учитывает цветы, зарезервированные в заказах.</p></aside>
+      <section class="orders-panel"><div class="section-title order-heading"><div><h2>Заказы</h2><span id="order-count"></span></div><button id="new-order">＋ Новый заказ</button></div><div id="orders"></div></section>
+    </div>
+  </main>
+  <dialog id="modal"><form id="form"><h2 id="modal-title"></h2><div id="fields"></div><p id="form-error" class="error" role="alert"></p><div class="actions"><button type="button" class="outline" id="cancel">Отмена</button><button type="submit">Сохранить</button></div></form></dialog>
+  <dialog id="decision" aria-labelledby="decision-title" aria-describedby="decision-description"><div class="decision-mark" id="decision-mark" aria-hidden="true"></div><h2 id="decision-title"></h2><p id="decision-description"></p><form method="dialog" class="actions" id="decision-actions"></form></dialog>
+  <div id="notice" hidden><span id="notice-message" role="status" aria-live="polite"></span><button type="button" id="notice-close" aria-label="Закрыть уведомление">×</button></div>
+  <footer>ТРВП-023 · Буланова Ника Андреевна · РК6-75Б</footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>
